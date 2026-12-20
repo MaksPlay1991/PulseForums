@@ -1,4 +1,4 @@
-# 📋 PulseForms (`BETA 0.5.5`)
+# 📋 PulseForms (`BETA 0.6.0`)
 
 > **Сучасний кросплатформний конструктор та клієнт опитувань на базі Flutter у стилі Material 3 Expressive.**  
 > **Modern cross-platform survey builder and client built with Flutter & Material 3 Expressive.**
@@ -8,7 +8,7 @@
 ![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Windows-6750A4?style=flat-square)
 ![Framework](https://img.shields.io/badge/Flutter-3.x-02569B?style=flat-square&logo=flutter)
 ![Design](https://img.shields.io/badge/UI-Material%203%20Expressive-7E57C2?style=flat-square)
-![Version](https://img.shields.io/badge/Release-BETA%200.5.5-orange?style=flat-square)
+![Version](https://img.shields.io/badge/Release-BETA%200.6.0-orange?style=flat-square)
 
 ---
 
